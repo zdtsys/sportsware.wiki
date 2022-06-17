@@ -1,1 +1,1 @@
-Community Sports Software for the People!
+Sportsware - community sports software for the people
