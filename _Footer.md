@@ -1,1 +1,1 @@
-Jon Zhu (jon@zdtsys.com)
+Community Sports Software for the People!
